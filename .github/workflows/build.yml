@@ -1,4 +1,6 @@
 name: Build Repo
+permissions:
+  contents: write
 on:
   push:
     branches: [ main ]
@@ -9,22 +11,24 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Install dpkg工具
+      - name: Install dpkg tools
         run: |
           sudo apt update
           sudo apt install -y dpkg-dev apt-utils
 
-      - name: 生成APT源索引
+      - name: Generate APT index
         run: |
           dpkg-scanpackages . /dev/null > Packages
           gzip -9 -f Packages
           apt-ftparchive release . > Release
 
-      - name: 自动提交生成的索引文件
+      - name: Commit & Push index files
         run: |
-          git config --global user.name "github-actions"
-          git config --global user.email "actions@github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add Packages Packages.gz Release
           git commit -m "auto update repo index" || true
           git push
