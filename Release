@@ -1,9 +1,13 @@
-Origin: yixing
-Label: yixing
-Suite: stable
-Version: 1.0
-Codename: ios
-Architectures: iphoneos-arm64e iphoneos-arm64 iphoneos-arm
-Components: main
-Description: yixing source
-Date: Tue, 15 Dec 2026 09:29:39 UTC
+Date: Tue, 15 Dec 2026 09:30:24 +0000
+MD5Sum:
+ adbe4fcf89ed5b037196181edd0ecd7f              565 Packages.gz
+ cde56eb1aafe22e90deb3066a7717885               38 Release
+SHA1:
+ 2cc81899383058f32177a3680aa823ff0b76e90f              565 Packages.gz
+ 9b6525fceb57a972293d83ad8c597c7b3d9d68b8               38 Release
+SHA256:
+ a510f6b727e76d571df0d60607173d300c9d04b2b85dc7be5f26fb3b81130709              565 Packages.gz
+ d4797c85f95a3ff00e7e1dfa5211b9307c662fcc1d3b5b5bc74a82c01b6ee7f5               38 Release
+SHA512:
+ a43cfcabbb187023a70118430046c1329c02c4ae3a8f102f2f1727896ce8ba3682d5e9910eefcc64fac5fa22d47567204d8c1bf24fdf9b932924d00ea2b8aa7e              565 Packages.gz
+ 365bbb844320057c586a1ed58de6b12727b321b95f453ae19ddc153c308ef3219061bc0af5c6e2ec4c12066aa9d57fe53d97e2340b9a37e5b3524f8f3165c25e               38 Release
